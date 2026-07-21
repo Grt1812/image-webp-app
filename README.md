@@ -25,7 +25,7 @@ Le projet est développé avec **uv** pour la gestion des dépendances et peut �
 Cloner le dépôt :
 
 ```bash
-git clone https://github.com/Grt/image-webp-app.git
+git clone https://github.com/Grt1812/image-webp-app.git
 cd image-webp-app
 ```
 
